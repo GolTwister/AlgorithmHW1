@@ -1,0 +1,6 @@
+total_dead 0
+year 3
+population 0 42 0
+wheat 2000 2 288
+land 17
+resources 153 1000 8282

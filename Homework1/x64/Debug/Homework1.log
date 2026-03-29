@@ -1,0 +1,10 @@
+﻿  Messages.cpp
+C:\Users\Никита\Desktop\2курсМагШРВ\Академ Разница\Открыто\Алгосы\Алгосы\Homework1\Messages.h(4,14): warning C4091: static : пропускается слева от "Messages", когда ни одна переменная не объявлена
+  (компиляция исходного файла "Messages.cpp")
+  
+  Writer.cpp
+C:\Users\Никита\Desktop\2курсМагШРВ\Академ Разница\Открыто\Алгосы\Алгосы\Homework1\Messages.h(4,14): warning C4091: static : пропускается слева от "Messages", когда ни одна переменная не объявлена
+  (компиляция исходного файла "Writer.cpp")
+  
+  Создание кода...
+  Homework1.vcxproj -> C:\Users\Никита\Desktop\2курсМагШРВ\Академ Разница\Открыто\Алгосы\Алгосы\Homework1\x64\Debug\Homework1.exe

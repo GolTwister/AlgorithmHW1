@@ -1,0 +1,39 @@
+﻿  Expenses.cpp
+  FileSystem.cpp
+  Game.cpp
+  Homework1.cpp
+C:\Users\Никита\Desktop\2курсМагШРВ\Академ Разница\Открыто\Алгосы\Алгосы\Homework1\Homework1.cpp(29,32): warning C4244: инициализация: преобразование "double" в "int", возможна потеря данных
+  Land.cpp
+  LandSystem.cpp
+  Messages.cpp
+C:\Users\Никита\Desktop\2курсМагШРВ\Академ Разница\Открыто\Алгосы\Алгосы\Homework1\Messages.h(4,14): warning C4091: static : пропускается слева от "Messages", когда ни одна переменная не объявлена
+  (компиляция исходного файла "Messages.cpp")
+  
+  Population.cpp
+  PopulationSystem.cpp
+  Random.cpp
+C:\Users\Никита\Desktop\2курсМагШРВ\Академ Разница\Открыто\Алгосы\Алгосы\Homework1\Random.cpp(11,52): warning C4244: аргумент: преобразование "float" в "_Ty", возможна потеря данных
+C:\Users\Никита\Desktop\2курсМагШРВ\Академ Разница\Открыто\Алгосы\Алгосы\Homework1\Random.cpp(11,52): warning C4244:         with
+C:\Users\Никита\Desktop\2курсМагШРВ\Академ Разница\Открыто\Алгосы\Алгосы\Homework1\Random.cpp(11,52): warning C4244:         [
+C:\Users\Никита\Desktop\2курсМагШРВ\Академ Разница\Открыто\Алгосы\Алгосы\Homework1\Random.cpp(11,52): warning C4244:             _Ty=int
+C:\Users\Никита\Desktop\2курсМагШРВ\Академ Разница\Открыто\Алгосы\Алгосы\Homework1\Random.cpp(11,52): warning C4244:         ]
+C:\Users\Никита\Desktop\2курсМагШРВ\Академ Разница\Открыто\Алгосы\Алгосы\Homework1\Random.cpp(11,47): warning C4244: аргумент: преобразование "float" в "_Ty", возможна потеря данных
+C:\Users\Никита\Desktop\2курсМагШРВ\Академ Разница\Открыто\Алгосы\Алгосы\Homework1\Random.cpp(11,47): warning C4244:         with
+C:\Users\Никита\Desktop\2курсМагШРВ\Академ Разница\Открыто\Алгосы\Алгосы\Homework1\Random.cpp(11,47): warning C4244:         [
+C:\Users\Никита\Desktop\2курсМагШРВ\Академ Разница\Открыто\Алгосы\Алгосы\Homework1\Random.cpp(11,47): warning C4244:             _Ty=int
+C:\Users\Никита\Desktop\2курсМагШРВ\Академ Разница\Открыто\Алгосы\Алгосы\Homework1\Random.cpp(11,47): warning C4244:         ]
+C:\Users\Никита\Desktop\2курсМагШРВ\Академ Разница\Открыто\Алгосы\Алгосы\Homework1\Random.cpp(12,21): warning C4244: return: преобразование "int" в "float", возможна потеря данных
+  Resources.cpp
+  Wheat.cpp
+  WheatSystem.cpp
+C:\Users\Никита\Desktop\2курсМагШРВ\Академ Разница\Открыто\Алгосы\Алгосы\Homework1\WheatSystem.cpp(7,65): warning C4244: аргумент: преобразование "double" в "int", возможна потеря данных
+  Writer.cpp
+C:\Users\Никита\Desktop\2курсМагШРВ\Академ Разница\Открыто\Алгосы\Алгосы\Homework1\Messages.h(4,14): warning C4091: static : пропускается слева от "Messages", когда ни одна переменная не объявлена
+  (компиляция исходного файла "Writer.cpp")
+  
+  YearState.cpp
+  Создание кода
+  Previous IPDB not found, fall back to full compilation.
+  All 357 functions were compiled because no usable IPDB/IOBJ from previous compilation was found.
+  Создание кода завершено
+  Homework1.vcxproj -> C:\Users\Никита\Desktop\2курсМагШРВ\Академ Разница\Открыто\Алгосы\Алгосы\Homework1\x64\Release\Homework1.exe
